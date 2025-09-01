@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QuickConnect</title>
+    <style>
+      :root{ --bg: #0b0b0e; --panel:#141416; --muted:#9aa0a6; --text:#e6e6e6; --accent:#3b82f6; }
+      *{ box-sizing: border-box; }
+      body{ margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; background:var(--bg); color:var(--text); }
+      a{ color:inherit; text-decoration:none; }
+      .container{ max-width:1100px; margin:0 auto; padding:16px; }
+      .nav{ position:sticky; top:0; background:rgba(11,11,14,.7); backdrop-filter: blur(6px); border-bottom:1px solid #222; z-index:10; }
+      .row{ display:flex; gap:12px; align-items:center; }
+      .grow{ flex:1; }
+      .btn{ background:var(--accent); border:none; color:white; padding:10px 14px; border-radius:12px; cursor:pointer; }
+      .btn.ghost{ background:transparent; border:1px solid #2a2a2e; color:var(--text); }
+      .card{ background:var(--panel); border:1px solid #222327; border-radius:16px; padding:14px; }
+      .grid{ display:grid; gap:12px; }
+      .grid2{ grid-template-columns: 1fr 1fr; }
+      .grid3{ grid-template-columns: repeat(3, 1fr); }
+      .input{ background:#0e0e11; border:1px solid #2a2a2e; color:var(--text); padding:10px; border-radius:12px; width:100%; }
+      .tab{ padding:8px 14px; border-radius:12px; background:#111215; color:#9aa0a6; }
+      .tab.active{ background:#2a2a2e; color:var(--text); }
+      .badge{ background:#0e1a33; color:#9ec1ff; padding:4px 8px; border-radius:999px; font-size:12px; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
